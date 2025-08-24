@@ -1,0 +1,156 @@
+/* General Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f0f0f5;
+    color: #333;
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+#header {
+    background-color: #007BFF;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+#header h1 {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+#header p {
+    font-size: 1.2em;
+}
+
+/* Navigation */
+#navigation {
+    background-color: #333;
+    overflow: hidden;
+}
+
+#navigation ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+#navigation li {
+    float: left;
+}
+
+#navigation a {
+    color: white;
+    display: block;
+    padding: 14px 20px;
+    text-align: center;
+    text-decoration: none;
+}
+
+#navigation a:hover {
+    background-color: #575757;
+    color: white;
+}
+
+/* Content */
+#content {
+    margin: 20px auto;
+    max-width: 800px;
+    padding: 20px;
+}
+
+#content h1 {
+    border-bottom: 2px solid #007BFF;
+    font-size: 2em;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+#content p {
+    margin-bottom: 20px;
+}
+
+/* Footer */
+#footer {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+/* Buttons */
+button, input[type="submit"] {
+    background-color: #007bff;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 10px 20px; /* Adjust padding for better fit */
+    text-align: center;
+    text-decoration: none;
+    width: auto; /* Set width to auto to fit content */
+    box-sizing: border-box; /* Ensure padding is included in width */
+    border-radius: 5px; /* Add border radius for rounded corners */
+    font-size: 16px; /* Increase font size for better readability */
+    transition: background-color 0.3s ease; /* Smooth transition for hover effect */
+}
+
+button:hover, input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Table Styles */
+table {
+    width: 100%; /* Ensure table takes full width */
+}
+
+table td {
+    padding: 6px; /* Reduce padding for better fit */
+    text-align: left;
+}
+
+/* Form Styles */
+form {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+
+form input, form select {
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    padding: 10px;
+    width: 100%;
+}
+
+/* Table Styles */
+table {
+    border-collapse: collapse;
+    margin: 20px 0;
+    width: 100%;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+table th {
+    background-color: #f2f2f2;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    #navigation li {
+        float: none;
+        width: 100%;
+    }
+}
